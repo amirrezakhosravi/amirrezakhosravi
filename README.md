@@ -50,7 +50,7 @@ A modern e-commerce storefront featuring a complete sandbox checkout experience.
 - Yekpay Sandbox integration
 - Server-side payment verification
 
-[Live Demo](https://forma-store-lac.vercel.app) · [Source Code](https://github.com/amirrezakhosravi/forma-store)
+[Live Demo](https://forma-store-three.vercel.app) · [Source Code](https://github.com/amirrezakhosravi/forma-store)
 
 ---
 
