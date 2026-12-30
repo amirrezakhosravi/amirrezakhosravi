@@ -1,16 +1,69 @@
-## Hi there 👋
+# Hey, I'm Amirreza Khosravi 👋
 
-<!--
-**amirrezakhosravi/amirrezakhosravi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React & Next.js
 
-Here are some ideas to get you started:
+I build modern, responsive, and user-friendly web applications with a focus on clean code, performance, and great user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning design concepts into functional products and continuously improving my frontend engineering skills.
+
+---
+
+### 🚀 Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Tools & Workflow**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+
+### 💻 Featured Projects
+
+**1. OCS Frontend Challenge**
+
+A responsive RTL landing page built with pixel-accurate Figma implementation.
+
+- Next.js 16 & React 19
+- TypeScript
+- Tailwind CSS 4
+- Responsive design & accessibility
+
+[Live Demo](https://ocs-frontend-challenge.vercel.app) · [Source Code](https://github.com/amirrezakhosravi/ocs-frontend-challenge)
+
+**2. Forma Store**
+
+A modern e-commerce storefront featuring a complete sandbox checkout experience.
+
+- Next.js & TypeScript
+- Responsive storefront
+- Shopping cart & checkout
+- Yekpay Sandbox integration
+- Server-side payment verification
+
+[Live Demo](https://forma-store-lac.vercel.app) · [Source Code](https://github.com/amirrezakhosravi/forma-store)
+
+---
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amirrezakhosravi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amirrezakhosravi&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amirrezakhosravi)
+
+**Always learning, building, and improving.**
